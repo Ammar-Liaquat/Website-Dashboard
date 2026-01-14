@@ -1,0 +1,100 @@
+.blog-news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 35px;
+
+}
+.blog-container{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    padding-top: 35px;
+    flex-wrap: wrap;
+}
+.blog-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.blog-text span{
+color: #ff5600;
+    font:16px "poppins", sans-serif;
+    margin-bottom: 22px;
+}
+.blog-text h2{
+    font-size: 47px;
+    font-family: "Josefin Sans", sans-serif;
+    color: black;
+    font-weight: 600;
+    line-height: 1.3;
+}
+@media screen and (max-width:768px) {
+    .blog-text h2{
+    font-size: 30px;
+}
+.blog-container{
+ 
+    gap: 75px;
+}
+}
+.blog-box{
+    position: relative;
+    padding: 79px 23px;
+    border-radius: 10px;
+}
+@media screen and (max-width:768px) {
+    
+}
+.blog-img img{
+
+    width: 100%;
+}
+.blog-img-text{
+   padding: 29px 20px 20px 31px;
+    background: #f7f9f8;
+    position: absolute;
+    bottom: -6px;
+    left: 40px;
+    width: 76%;
+    border-radius: 10px;
+
+}
+
+.blog-img-text h5{
+    font-size: 25px;
+    color: black;
+    font-family: "Josefin Sans", sans-serif;
+}
+@media screen and (max-width:768px) {
+    .blog-img{
+        width: 92%;
+    }
+    .blog-img-text{
+        bottom: 30px;
+    }
+    .blog-img-text h5{
+        font-size: 18px;
+    }
+}
+@media screen and (max-width:450px) {
+    .blog-img-text{
+        width: 57%;
+        bottom: -45px;
+    left: 65px;
+    }
+    .blog-box{
+    padding: 79px 23px 0 56px;
+}
+ 
+}
+.blog-img-text:hover{
+    cursor: pointer;
+    background-color: #ff5600;
+    color: white;
+
+}
+ .blog-img-text h5:hover{
+        color: white;
+        transition: color 0.4s linear;
+    }

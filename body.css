@@ -1,0 +1,246 @@
+.hero-img {
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.hero-img img{
+    width: 100%;
+    height: 100%;
+}
+
+
+.hero-cap{
+    position: absolute;
+    top: 30%;
+    right:12%;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    align-self: flex-end;
+
+}
+@media screen and (min-width:1520px) and (max-width:2860px) {
+    .hero-cap{
+        right: 40%;
+    }
+}
+@media screen and (min-width:992px) and (max-width:1520px) {
+    .hero-cap{
+
+    top: 15%;
+    right:20%; 
+    }
+}
+@media screen and (min-width:768px) and (max-width:992px) {
+    .hero-cap{
+
+    top: 7%;
+    right:20%; 
+    }
+}
+
+.hero-caption{
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 857px;
+    width: 100%;
+    gap: 35px;
+    animation: anime 6s ease-in-out 5s infinite;
+}
+@media screen and (max-width: 857px) {
+.hero-caption{
+   max-width: 480px;
+   width: 100%;     
+    }
+}
+@keyframes anime {
+ 0% {
+        opacity: 0.5;
+        transform: translateX(-55px);
+    }
+    16.66% { /* 1 second actual animation */
+        opacity: 1;
+        transform: translateX(0px);
+    }
+    100% { /* remaining 5 second pause */
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.hero-caption span{
+     font:16px "poppins", sans-serif;
+      color: #ff5600;
+      
+}
+.hero-caption h1{
+    font: 87px "Josefin Sans", sans-serif;
+    color: #212025;
+    font-weight: 700;
+    padding: 0px 0px 35px;
+}
+.hero-caption p{
+    font:16px "poppins", sans-serif;
+    color: #212025;
+
+}
+@media screen and (max-width:1200px) {
+   .hero-caption h1{
+    font: 60px "Josefin Sans", sans-serif;
+    color: #212025;
+    font-weight: 700;
+    padding: 0px 0px 35px;
+}
+}
+@media screen and (min-width:768px) and (max-width:992px) {
+    .hero-caption h1{
+    font: 50px "Josefin Sans", sans-serif;
+    color: #212025;
+    font-weight: 700;
+    padding: 0px 0px 25px;
+}
+.hero-caption{
+    max-width: 600px;
+    width: 100%;
+    right: 20%;
+}
+}
+@media screen and (min-width:675px) and (max-width:768px) {
+    
+   .hero-cap {
+        top: 4%;
+        right: 39%;
+        max-width: 400px;
+        width: 100%;
+ }
+ .hero-caption h1{
+    font: 35px "Josefin Sans", sans-serif;
+    font-weight: 700;
+ }
+ .hero-caption p{
+    font:13px "poppins", sans-serif;
+ }
+ .hero-caption #btn-3{
+    height: 60px;
+    width: 150px;
+    font:13px "poppins", sans-serif;
+ }
+}
+@media screen and (max-width:675px) {
+    .hero-cap{
+        top: 4%;
+        right: 39%;
+        max-width: 320px;
+        width: 100%;
+    }
+     .hero-caption{
+ 
+    gap: 2px;
+}
+     .hero-caption h1{
+    font: 25px "Josefin Sans", sans-serif;
+    font-weight: 700;
+ }
+ .hero-caption p{
+    font:13px "poppins", sans-serif;
+ }
+ .hero-caption #btn-3{
+    height: 60px;
+    width: 120px;
+    font:13px "poppins", sans-serif;
+ }
+}
+@media screen and (max-width:534px) {
+        .hero-cap{
+        top: 4%;
+        right: 30%;
+        width: 100%;
+    }
+}
+@media screen and (max-width:478px) {
+        .hero-cap{
+        top: 4%;
+        right: 20%;
+        width: 100%;
+    }
+      .hero-caption h1{
+    font: 18px "Josefin Sans", sans-serif;
+    color: #212025;
+    font-weight: 700;
+    padding: 0px 0px 17px;
+}
+    .hero-caption p{
+        font:10px "poppins", sans-serif;
+    }
+ .hero-caption span{
+    font:13px "poppins", sans-serif; 
+ }
+  .hero-caption #btn-3{
+    height: 40px;
+    width: 100px;
+    font:11px "poppins", sans-serif;
+ }
+}
+@media screen and (max-width:398px) {
+        .hero-cap{
+        top: 4%;
+        right: 12%;
+        width: 100%;
+    }
+}
+@media screen and (max-width:362px) {
+        .hero-cap{
+        top: 4%;
+        right: 6%;
+        width: 100%;
+    }
+}
+@media screen and (max-width: 344px) {
+    .hero-cap{
+        top: 4%;
+        right: 2%;
+        width: 100%;
+    }
+       .hero-caption h1{
+    font: 17px "Josefin Sans", sans-serif;
+    color: #212025;
+    font-weight: 700;
+    padding: 0px 0px 12px;
+}
+@media screen and (max-width: 330px) {
+    .hero-cap{
+        top: 4%;
+        right: 1%;
+        width: 100%;
+    }
+}
+}
+
+#btn-3{
+    height: 60px;
+    width: 195px;
+    color: #f7f7f7;
+    border: none;
+    font:16px "poppins",sans-serif;
+    cursor: pointer;
+    background: none;
+    border-radius: 5px;
+    background: none;
+    letter-spacing: 1px;
+    background-color: #ff5600; 
+}
+ 
+#btn-3:hover{
+    background-color: #27211e;
+    transition: color 0.4s linear;
+}
+@media screen and (max-width:768px) {
+    .hero-img{
+        margin-top: 85px;
+    }
+}
+
+
+

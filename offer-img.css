@@ -1,0 +1,122 @@
+ .menu-container{
+  width: 100%;
+}
+
+.menu-img-container{
+    display: flex;
+    justify-content: center;
+    gap: 1px;
+    flex-wrap: wrap;
+}
+
+
+.menu-img-container-1{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+.offer-img{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.offer-menu-img-text{
+    position: absolute;
+    top: 50%;
+    bottom: 0;
+    opacity: 0;
+    color: white;
+    transition: 1s;
+}
+.offer-menu-img-text-1{
+    text-align: center;
+}
+.offer-menu-img-text-1 span{
+    color: #ff5600;
+    font:30px "poppins", sans-serif;
+    font-weight: 500;
+    margin-bottom: 7px;
+    display: block;
+}
+.offer-menu-img-text-1 p{
+    color: #fff;
+    margin-bottom: 40px;
+    font-size: 13px;
+}
+.offer-menu-img-text-1 h4{
+    font: 49px "Josefin Sans", sans-serif;
+}
+.btn-9{
+    height: 60px;
+    width: 195px;
+    color: #f7f7f7;
+    border: none;
+    font:16px "poppins",sans-serif;
+    cursor: pointer;
+    background: none;
+    border-radius: 5px;
+    background: none;
+    letter-spacing: 1px;
+    background-color: #ff5600; 
+}
+.offer-menu-img-text:hover{
+    opacity: 1; 
+    transform: translateY(-50%);
+
+}
+
+.offer-img img{
+    display: block;
+    width: 100%; 
+    height: auto;
+    transition: filter 0.3s ease;
+}
+.offer-img img:hover{
+    cursor: pointer;
+   filter: brightness(50%);
+}
+
+@media (max-width: 768px){
+    .menu-img-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-img-container-1{
+        flex-direction: row; 
+    }
+
+    .offer-img{
+        width: 100%;
+        max-width: 400px;
+    }
+}
+@media screen and (max-width:500px) {
+    .menu-img-container-1{
+        flex-direction: row; 
+        flex-wrap: wrap;
+        max-width: 400px;
+    }
+    .offer-img img {
+        height: 315px;
+    }
+    .offer-menu-img-text:hover{
+    opacity: 1; 
+    transform: translateY(-70%);
+
+}
+    .offer-menu-img-text-1 span{
+        font-size: 20px;
+    }
+  .offer-menu-img-text-1 h4{
+    font-size: 30px;
+    
+}
+ .btn-9{
+    width: 150px;
+    font-size: 13px;
+ }
+}
+
+

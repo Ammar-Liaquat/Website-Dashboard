@@ -1,0 +1,238 @@
+.table{
+    position: relative;
+    margin-top: 100px;
+    max-height: 600px;
+    width: 100%;
+}
+.table-0{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.table-img{
+    width: 100%;
+}
+
+.table-img img {
+    height: 598px;
+    width: 100%;
+   display: block;
+}
+.table-text{
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translate(-50%, -15%);
+    text-align: center;
+}
+.table-text span{
+      font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 22px;
+    color: #ff5600;
+}
+.table-text h2{
+    font-size: 49px;
+    display: block;
+    color: #212025;
+    font-weight: 600;
+    margin-bottom: 17px;
+    line-height: 1.3;
+}
+@media screen and (max-width:768px) {
+    .table-text{
+        width: 100%;
+        top: 10%;
+        padding-top: 10px;
+    }
+    
+    .table-text h2{
+        font-size: 25px;
+    }
+    .table-img img {
+    width: 100%;
+   display: block;
+   object-fit: none;
+    height: 652px;
+}
+}
+@media screen and (max-width:440px) {
+    .table-text h2{
+        font-size: 18px;
+    }
+    .table-img img {
+    width: 100%;
+   display: block;
+}
+}
+
+.table-time-0{
+    height: 200px;
+    width: 1000px;
+    position: absolute;
+    top:36%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    gap: 15px;
+    border-radius: 10px;
+    flex-wrap: wrap;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0,0.2);
+
+}
+@media screen and (max-width:1024px) {
+    .table-time-0{
+        height: 150px;
+        width: 750px;
+    }
+       .table-text h2{
+        font-size: 30px;
+    }
+}
+@media screen and (max-width:800px) {
+     .table-time-0{
+        height: 150px;
+        width: 500px;
+    }
+     
+}
+@media screen and (max-width:530px) {
+   .table-time-0{
+        height: 150px;
+        width: 380px;
+    }
+}
+@media screen and (max-width:400px) {
+  .table-time-0{
+    gap: 7px;
+        height: 320px;
+        width: 258px;
+  }
+}
+
+.custom-select {
+  width: 160px;
+  position: relative;
+  cursor: pointer;
+}
+
+.selected {
+  height: 40px;
+  padding: 10px;
+  background: #eee;
+  border: 1px solid #aaa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font:14px "poppins", sans-serif;
+  border: none;
+  color: #9D9D9D;
+}
+
+
+.selected i {
+  transition: 0.3s;
+}
+
+.selected.active i {
+  transform: rotate(180deg);
+}
+
+.options {
+  display: none;
+  position: absolute;
+  width: 100%;
+  border: 1px solid #aaa;
+  background: white;
+
+  
+
+}
+
+.options div {
+  font:14px "poppins", sans-serif;
+  padding: 10px;
+  color: #9D9D9D;
+  background-color: #F6F6F6;
+  border: none;
+  transition-delay: 0.2s ;
+  transition-property: transform;
+  transition-duration: 3s;
+  transition-timing-function: ease-in-out;
+ 
+}
+
+.options div:hover {
+
+  background: #f0f0f0;
+}
+
+.table-date{
+    height: 40px;
+  width: 160px;
+      display: flex;
+    align-items: center;
+  padding: 10px;
+  background: #eee;
+  border: 1px solid #aaa;
+  font:14px "poppins", sans-serif;
+  border: none;
+  cursor: pointer;
+  color: #9D9D9D;
+}
+.table-date input{
+  cursor: pointer;
+  opacity: 0;
+  width: 0px;
+}
+.table-time{
+    height: 40px;
+      width: 160px;
+    display: flex;
+    align-items: center;
+  padding: 10px;
+  background: #eee;
+  border: 1px solid #aaa;
+  font:14px "poppins", sans-serif;
+  border: none;
+  cursor: pointer;
+  color: #9D9D9D;
+}
+.table-time input{
+  cursor: pointer;
+  opacity: 0;
+  width: 0px;
+}
+#btn-4{
+    height: 60px;
+    width: 200px;
+    color: #464d65;
+    font:14px "poppins", sans-serif;
+    border: 1px solid #ff5600;
+    cursor: pointer;
+    background: none;
+    border-radius: 5px ;
+    background: none;
+    letter-spacing: 1px;
+}
+#btn-4:hover{
+    background-color: #ff5600;
+    color: #f7f7f7;
+    transition: color 0.4s linear;
+}
+@media screen and (max-width:768px) {
+  .selected{
+    width: 140px;
+  }
+  #btn-4{
+    width: 160px;
+  }
+}
+@media screen and  (max-width:400px){
+  .selected{
+    width: 160px;
+    margin-left: -12px;
+  }
+}
